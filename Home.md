@@ -1,1 +1,1 @@
-Welcome to the Exercise2_BasicUI wiki!
+Hi, i did not create two different applications for BASIC UI CONTROL exercise, i just implement both exercise (1,2) in one application and you can swipe between solution just by swipping rigt or left on running application. I hope this is appropriate solution
